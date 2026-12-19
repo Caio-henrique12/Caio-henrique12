@@ -12,7 +12,7 @@
 
 ## 🚀 Sobre mim
 
-- 🎓 Estudante de curso técnico em programação (ETEC) — desenvolvimento de sistemas, MySQL e análise de sistemas
+- 🎓 Estudante de curso técnico em programação (ETEC) — desenvolvimento de sistemas, MySQL e análise de sistemas (concluído)
 - 🎮 Criador do **DSMON RPG**, jogo de mundo aberto no navegador feito em grupo como TCC
 - 🤖 Apaixonado por inteligência artificial aplicada à criação: animações, jogos e automação de conteúdo
 - 📺 Criador de conteúdo no YouTube com canais de animação e curiosidades
